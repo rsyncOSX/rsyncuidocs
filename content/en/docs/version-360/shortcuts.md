@@ -62,6 +62,7 @@ Running the shortcut while only *GitHub backup* is allowed stops with a message 
 
 After verifying and allowing the remaining tasks, every task in the list has a green checkmark. With no task selected, the inspector says *Select a task*.
 
+## Unknown Action" in Shortcuts?
 
 <div class="alert alert-info" role="alert">
 
