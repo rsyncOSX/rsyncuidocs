@@ -21,6 +21,10 @@
 /docs/administration             /docs/settings/                       301
 /docs/toolssh                    /docs/ssh-setup/                      301
 
+# Schedule removed from the app; Limitations page renamed
+/docs/core-features/schedule     /docs/core-features/                  301
+/docs/getting-started/limitations  /docs/getting-started/long-running-tasks/  301
+
 # Old /post section
 /post/important                  /docs/getting-started/important/      301
 /post/sshsettings                /docs/ssh-setup/ssh-settings/         301
@@ -54,5 +58,7 @@
 /tags/notifications              /tags/                                301
 /tags/rsyncversions              /tags/                                301
 /categories/technical-details    /categories/                          301
+/tags/schedule                   /tags/                                301
+/tags/limitations                /tags/                                301
 
 /sitemap_index.xml               /sitemap.xml                          301
