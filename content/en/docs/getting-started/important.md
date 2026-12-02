@@ -2,6 +2,7 @@
 author = "Thomas Evensen"
 title = "Important"
 date = "2025-03-22"
+weight = 10
 tags = ["important"]
 categories = ["general information"]
 +++
@@ -12,7 +13,7 @@ The interface may feel challenging if you are new to the `rsync` command-line to
 
 <div class="alert alert-secondary" role="alert">
 
-A user found that real-time progress updates don't work properly with the default `/usr/bin/rsync` (openrsync). The progress is visible during synchronization in the main view. Consider updating rsync, as mentioned in section "Latest version of rsync".
+With the built-in `/usr/bin/rsync` (openrsync), the progress bar may not update during synchronization. Installing rsync 3.x fixes this; see [Latest version of rsync](/docs/getting-started/rsync-version/).
 
 </div>
 
@@ -34,7 +35,7 @@ As a safety precaution, `--delete` is *not* enabled by default on new tasks. Tur
 
 #### Add and remove the delete parameter
 
-Select *Parameters* tab within the Tasks menu, select the task, and toggle *Add --delete parameter* (**ON** means included). After toggling, remember to update the task.
+Open the task's *Parameters* tab, select the task, and toggle *Add --delete parameter* (**ON** means included). After toggling, remember to update the task.
 
 - if ON, the --delete parameter is included
 - if OFF, the --delete parameter is removed
@@ -43,30 +44,28 @@ Select *Parameters* tab within the Tasks menu, select the task, and toggle *Add 
 
 ### Always verify new task
 
-Before running a new task, perform a `--dry-run` and inspect the result. If you set an empty source and `--delete` is enabled, rsync will delete all files in the destination.
+Before running a new task, verify it with a dry run (`--dry-run`) and inspect the result. If you set an empty source and `--delete` is enabled, rsync will delete all files in the destination.
 
 <div class="alert alert-danger" role="alert">
 
-Incorrect rsync parameters can delete data, and RsyncUI does not block such choices. See *Getting started* or *Tasks* for how to verify a task before running it.
+Incorrect rsync parameters can delete data, and RsyncUI does not block such choices. See [Your first task](/docs/getting-started/getting-started/#verify-your-task) for how to verify a task before running it.
 
 </div>
 
-### Temporary halt tasks
+### Pause a task
 
-You can temporarily halt a task. In the Synchronize view, right-click a task to toggle halt; the task keeps its type when resumed. Halted tasks are greyed out.
+You can pause (halt) a task so it is skipped. In the Synchronize view, right-click a task to toggle halt; the task keeps its type when resumed. Halted tasks are greyed out.
 
 {{< figure src="/images/important/halttask.png" alt="" position="center" style="border-radius: 8px;" >}}
 
-### Two options to save updates to data
+### Keep copies of changed or deleted files
 
-These options apply to the data synchronized by RsyncUI. By enabling either of these options, you can save changes to data, such as deletions or updates, prior to a synchronization task.
+By default, a synchronization overwrites changed files and (with `--delete`) removes deleted ones in the destination. To keep the previous versions, use one of these options.
 
 <div class="alert alert-secondary" role="alert">
 
-There are two options to automatically save changes to data when it is changed or deleted. 
+**Option 1:** `rsync` supports a *backup* flag. Switching it *on* in the task's *Parameters* tab adds the required parameters. You can change the backup directory to any location.  
 
-**Option 1:** `rsync` supports a *backup* flag. Switching this *on* in the *Rsync parameters* view adds the required parameters. You may change the backup directory to any location you want.  
-
-**Option 2:** *Snapshots* require rsync 3.x. See *Snapshots* for details on enabling and using them.
+**Option 2:** *Snapshots* keep a full history of earlier versions and require rsync 3.x. See [Snapshots](/docs/core-features/snapshots/).
 
 </div>

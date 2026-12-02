@@ -22,7 +22,7 @@ Native macOS applications for file synchronization, photo culling, and private o
 
 ## Background
 
-I started **RsyncOSX** in August 2016 as a way to learn Swift. After eight years of releases, it was archived in August 2024. RsyncUI carried that work forward, while RawCull and RawCullBrowse grew out of my photography.
+I started **RsyncOSX** in August 2016 as a way to learn Swift. After eight years of releases, it was archived in August 2024. RsyncUI carried that work forward, while RawCull and RawBrowse grew out of my photography.
 
 I hold a master’s degree in computing science, earned in the early 1990s. Most of my career was spent in IT management rather than hands-on development. My coding experience comes from these personal projects, along with documentation, AI tools, and studying how other developers solve problems. I’m a solo developer, and user feedback helps me shape the apps and their interfaces.
 
@@ -30,7 +30,7 @@ I retired in May 2022 at age 62. Outside of code, I’m an avid [bird photograph
 
 ## Development
 
-These projects are built with **Swift** and **SwiftUI**, using native macOS APIs. RawCull is digitally signed and notarized by Apple.
+These projects are built with **Swift** and **SwiftUI**, using native macOS APIs. RsyncUI and RawCull are digitally signed and notarized by Apple.
 
 ## Get in touch
 

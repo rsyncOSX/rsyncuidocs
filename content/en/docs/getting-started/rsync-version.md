@@ -1,6 +1,7 @@
 +++
 author = "Thomas Evensen"
 date = "2025-01-30"
+weight = 15
 title =  "Latest version of rsync"
 tags = ["rsync version"]
 categories = ["general information"]
@@ -14,9 +15,17 @@ The default `/usr/bin/rsync` differs between macOS versions:
 
 <div class="alert alert-secondary" role="alert">
 
-I strongly recommend installing the latest version of rsync (version 3.x) to take full advantage of RsyncUI's features.
+Install the latest version of rsync (version 3.x) to get the full benefit of RsyncUI. Some features, such as snapshots, need it.
 
 </div>
+
+### Check which rsync you have
+
+```bash
+rsync --version
+```
+
+The first line shows the version. `openrsync` or `2.6.9` means you are using the built-in version.
 
 ### Installing rsync via Homebrew
 
@@ -29,6 +38,6 @@ After installation, configure RsyncUI:
 
 1. Navigate to Settings and select *Rsync and path*
 2. Enable *Rsync ver3.x*
-3. RsyncUI will automatically set the correct path
+3. RsyncUI sets the correct path automatically: `/opt/homebrew/bin` on Apple Silicon, `/usr/local/bin` on Intel Macs
 
-**Note:** RsyncUI's snapshot and sync remote features require rsync version 3.x due to limitations in version 2.6.9.
+**Note:** *snapshot* and *syncremote* tasks require rsync 3.x; the built-in version does not support them.

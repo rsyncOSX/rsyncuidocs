@@ -6,7 +6,7 @@ tags = ["new tasks","profile"]
 categories = ["synchronize"]
 +++
 
-A task requires a minimum of a source directory and a destination directory. The destination can be a local attached disk or a remote server.
+A task needs at least a source folder and a destination folder. The destination can be a local attached disk or a remote server.
 
 <div class="alert alert-danger" role="alert">
 
@@ -14,26 +14,24 @@ Always verify the result of a new task before executing. Select *"Verify tasks"*
 
 </div>
 
-Pressing the `Enter` key will advance to the next field. Pressing the `Enter` key will automatically add a new task after the last input. Tasks are saved to permanent storage after each entry.
+Press `Return` to move to the next field. Pressing `Return` in the last field adds the task. Tasks are saved automatically.
 
 {{< figure src="/images/add/add.png" alt="" position="center" style="border-radius: 8px;" >}}
 
 ### Delete Tasks
 
-Select the tasks you wish to delete and delete them from the Edit menu or by pressing the `backspace` button.
+Select the tasks to delete and choose Delete from the Edit menu, or press the `Delete` key.
 
 {{< figure src="/images/add/delete.png" alt="" position="center" style="border-radius: 8px;" >}}
 
-### Data about Tasks
-
-The following data pertains to tasks:
+### Task fields
 
 ##### Action
 
-- *synchronize* - default action for synchronize data from a *source* to a *destination*
-- *snapshot* - saves changes and deletions prior to a synchronize operation
-- *syncremote* - synchronize data from a remote *source* to a *local* folder
-    - when adding a `syncremote` action, add the *local folder first* and the *remote folder as second*, RsyncUI will do the flip
+- *synchronize* - the default: copies data from a *source* to a *destination*
+- *snapshot* - like synchronize, but keeps earlier versions of changed and deleted files
+- *syncremote* - copies data from a remote server to a *local* folder
+    - enter the *local* folder as *Source* and the *remote* folder as *Destination*; RsyncUI reverses the direction when it runs the task
 
 ##### Folder Parameters
 
@@ -49,13 +47,13 @@ A trailing `/` on the *source* changes what rsync copies:
 
 A trailing slash on the destination has no effect.
 
-- *Add*  - add a trailing slash to both the source and destination
+- *Add* (recommended) - add a trailing slash to both the source and destination, so the folder's contents are copied
 - *Do not add* - do not add a trailing slash, or if added remove it
-- *Do not check* - do not check for trailing slash or not on either the source or destination
+- *Do not check* - leave the source and destination exactly as typed
 
 ##### Synchronize ID
 
-- *Synchronize ID* - informal tag for the task
+- *Synchronize ID* - a name for the task, shown in lists
 
 ##### Remote Parameters
 
@@ -64,4 +62,4 @@ A trailing slash on the destination has no effect.
 
 ### Copy and Paste Tasks
 
-Shortcuts for copy and paste are `⌘C` and `⌘V`, or from the Edit menu. The copy and paste operation creates a copy of the selected tasks and marks them with the "copy" status. The copied tasks retain all parameters.
+Copy and paste tasks with `⌘C` and `⌘V`, or from the Edit menu. Pasting creates copies of the selected tasks with all their parameters, marked as "copy".

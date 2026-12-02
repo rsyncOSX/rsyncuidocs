@@ -2,6 +2,7 @@
 author = "Thomas Evensen"
 title = "Limitations"
 date = "2025-03-22"
+weight = 30
 tags = ["limitations"]
 categories = ["general information"]
 +++

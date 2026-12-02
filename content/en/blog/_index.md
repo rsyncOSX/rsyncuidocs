@@ -3,4 +3,6 @@ title: Blog
 menu: {main: {weight: 40}}
 ---
 
-Updates, release notes, and technical write-ups about RsyncUI.
+Release notes for each version of RsyncUI: new features, changes and fixes. The newest release is listed first.
+
+Looking for how to use the app? Start with the [documentation](/docs/).

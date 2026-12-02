@@ -8,6 +8,15 @@ categories = ["ssh setup"]
 
 To synchronize to a remote server, RsyncUI requires passwordless SSH key authentication. Password-based authentication is not supported. SSH keys are more secure than passwords and allow RsyncUI to run unattended tasks without prompting.
 
+### Quick path: default SSH key
+
+If you already have a default key (`~/.ssh/id_rsa`) and use port 22:
+
+1. Copy your public key to the server: `ssh-copy-id user@server`
+2. Check that you can log in without a password: `ssh user@server`
+
+That's all; RsyncUI needs no further SSH settings. For a custom key location or port, follow the steps further down.
+
 ### Default SSH keys
 
 If you use the standard RSA key location (`~/.ssh/id_rsa`) and the default port 22, no extra configuration is needed in RsyncUI. RsyncUI detects the key automatically and appends `-e ssh` to the rsync command to tunnel and encrypt the transfer.
@@ -25,8 +34,6 @@ where:
 
 - `-i ~/.keypath/identityfile` is the SSH keypath and identity file
 - `-p NN` is the port number (default 22)
-
-Custom keypaths must start with `~` followed by `/` and contain at least two forward slashes. RsyncUI validates this before saving.
 
 For example, a custom keypath might look like:
 ```bash
@@ -48,23 +55,25 @@ RsyncUI uses the standard tools `ssh-keygen` and `ssh-copy-id`. Run the followin
 
 <div class="alert alert-secondary" role="alert">
 
-Custom SSH key pairs must follow the format `~/.ssh_keypath/identityfile`, and the SSH port must be an integer value. RsyncUI validates these settings before saving.
+A custom keypath must have the form `~/.ssh_keypath/identityfile`: it starts with `~/` and contains at least two `/`. The SSH port must be a whole number. RsyncUI checks both before saving.
 
 </div>
 
 #### Step 1: Create the SSH directory
 ```bash
-cd
-mkdir .ssh_rsyncosx
+mkdir -p ~/.ssh_rsyncosx
+chmod 700 ~/.ssh_rsyncosx
 ```
+
+The `chmod` makes the directory readable only by you, which SSH requires.
 
 #### Step 2: Generate the key pair
 ```bash
-ssh-keygen -t rsa -N "" -f ~/.ssh_rsyncosx/rsyncosx
+ssh-keygen -t ed25519 -N "" -f ~/.ssh_rsyncosx/rsyncosx
 ```
 
 **Parameters explained:**
-- `-t rsa` — creates an RSA key pair
+- `-t ed25519` — creates an Ed25519 key pair, the modern default (use `-t rsa` only for old servers that need it)
 - `-N ""` — sets no passphrase
 - `-f ~/.ssh_rsyncosx/rsyncosx` — specifies where to save the keys
 
@@ -75,18 +84,13 @@ ssh-copy-id -i ~/.ssh_rsyncosx/rsyncosx.pub -p NN user@server
 
 Replace `NN` with your SSH port (default 22), `user` with your remote username, and `server` with your server address.
 
-#### Step 4: Set correct permissions
-```bash
-chmod 700 ~/.ssh_rsyncosx
-```
-
-#### Step 5: Verify the connection
+#### Step 4: Verify the connection
 ```bash
 /usr/bin/ssh -p NN -i ~/.ssh_rsyncosx/rsyncosx user@server
 ```
 
 A successful login confirms the key pair is working. If it fails, check that `ssh-copy-id` completed without errors and that the permissions on `~/.ssh_rsyncosx` are correct.
 
-#### Step 6: Configure RsyncUI
+#### Step 5: Configure RsyncUI
 
 Open **Settings → SSH** and enter your custom keypath and identity file. RsyncUI will apply these settings to all remote tasks. You can also set per-task SSH parameters in the task's Parameters tab, which will override the global setting.
