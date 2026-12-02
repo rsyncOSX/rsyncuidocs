@@ -46,8 +46,13 @@
 /blog/There                      /blog/                                301
 /blog/technicaldetails           /blog/                                301
 
-# Removed tags and categories
-/tags/*                          /tags/                                301
-/categories/*                    /categories/                          301
+# Removed tags and categories (listed one by one: Netlify ignores a
+# wildcard like /tags/* that redirects into its own path)
+/tags/version-3.2.0              /tags/                                301
+/tags/version-3.0.6              /tags/                                301
+/tags/asynchronous               /tags/                                301
+/tags/notifications              /tags/                                301
+/tags/rsyncversions              /tags/                                301
+/categories/technical-details    /categories/                          301
 
 /sitemap_index.xml               /sitemap.xml                          301
