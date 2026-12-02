@@ -137,8 +137,8 @@ params:
 
   copyright:
     authors: >-
-      Docsy Authors | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
-    from_year: 2018
+      Thomas Evensen | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0) |
+    from_year: 2024
     to_year: present
 
   # User interface configuration
