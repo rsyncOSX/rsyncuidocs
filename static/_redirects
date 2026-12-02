@@ -1,0 +1,53 @@
+# Netlify redirects for old URLs that still get traffic (from GA4 landing pages).
+# A rule only applies when no page exists at the old path.
+# Format: <old path>  <new path>  301
+
+# Docs renamed from version-400 to version-360 (Nov 2026)
+/docs/version-400                /docs/version-360/                    301
+/docs/version-400/*              /docs/version-360/:splat              301
+
+# Old docs layout
+/docs/synchronize                /docs/core-features/synchronize/      301
+/docs/gettingstarted             /docs/getting-started/                301
+/docs/important                  /docs/getting-started/important/      301
+/docs/admin/configfiles          /docs/reference/config-files/         301
+/docs/admin/rsyncversion         /docs/getting-started/rsync-version/  301
+/docs/rsync                      /docs/getting-started/rsync-version/  301
+/docs/newandupdatetasks          /docs/tasks/new-tasks/                301
+/docs/addconfigurations          /docs/tasks/new-tasks/                301
+/docs/quicktask                  /docs/core-features/quick-task/       301
+/docs/core-features/tasks        /docs/tasks/                          301
+/docs/profiles                   /docs/core-features/profiles/         301
+/docs/administration             /docs/settings/                       301
+/docs/toolssh                    /docs/ssh-setup/                      301
+
+# Old /post section
+/post/important                  /docs/getting-started/important/      301
+/post/sshsettings                /docs/ssh-setup/ssh-settings/         301
+/post/ssh                        /docs/ssh-setup/                      301
+/post/addconfigurations          /docs/tasks/new-tasks/                301
+/post/rsync                      /docs/getting-started/rsync-version/  301
+/post/changelog                  /blog/releases/                       301
+/post                            /docs/                                301
+/post/*                          /docs/                                301
+
+# Release posts whose date (and so URL) changed, or that were renamed/removed
+/blog/2026/10/30/version-3.5.0   /blog/2026/11/21/version-3.5.0/       301
+/blog/2026/11/14/version-3.5.0   /blog/2026/11/21/version-3.5.0/       301
+/blog/2026/11/15/version-3.5.0   /blog/2026/11/21/version-3.5.0/       301
+/blog/2026/11/18/version-3.5.0   /blog/2026/11/21/version-3.5.0/       301
+/blog/2026/08/13/version-3.0.4   /blog/2026/09/10/version-3.0.5/       301
+/blog/2026/09/07/version-3.0.4   /blog/2026/09/10/version-3.0.5/       301
+/blog/2026/10/04/version-3.0.6   /blog/releases/                       301
+/blog/2026/10/28/version-3.2.0   /blog/releases/                       301
+
+# Removed blog posts
+/blog/2025/*                     /blog/                                301
+/blog/There                      /blog/                                301
+/blog/technicaldetails           /blog/                                301
+
+# Removed tags and categories
+/tags/*                          /tags/                                301
+/categories/*                    /categories/                          301
+
+/sitemap_index.xml               /sitemap.xml                          301
