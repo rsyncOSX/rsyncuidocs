@@ -5,8 +5,8 @@ linkTitle = "2. Task inspector"
 date = "2026-11-26"
 weight = 20
 description = "The Tasks workspace and the General, Rsync Options and Logs tabs of the inspector."
-tags = ["version 4.0.0"]
-categories = ["version 4.0.0"]
+tags = ["version 3.6.0"]
+categories = ["version 3.6.0"]
 +++
 
 ## General

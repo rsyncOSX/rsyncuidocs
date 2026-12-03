@@ -5,8 +5,8 @@ linkTitle = "4. Shortcuts"
 date = "2026-11-26"
 weight = 40
 description = "Create and run a Synchronize Tasks shortcut in the Shortcuts app."
-tags = ["version 4.0.0"]
-categories = ["version 4.0.0"]
+tags = ["version 3.6.0"]
+categories = ["version 3.6.0"]
 +++
 
 RsyncUI adds two actions to the Shortcuts app. They also work from Siri and Spotlight, without opening the RsyncUI window, and RsyncUI quits by itself when the action is done.

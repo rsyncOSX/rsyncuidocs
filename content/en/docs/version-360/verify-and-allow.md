@@ -5,8 +5,8 @@ linkTitle = "3. Verify and allow"
 date = "2026-11-26"
 weight = 30
 description = "Verify a task and allow it to be synchronized from Shortcuts."
-tags = ["version 4.0.0"]
-categories = ["version 4.0.0"]
+tags = ["version 3.6.0"]
+categories = ["version 3.6.0"]
 +++
 
 *Synchronize Tasks* only runs tasks you have approved:

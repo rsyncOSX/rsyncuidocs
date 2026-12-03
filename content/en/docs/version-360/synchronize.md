@@ -5,8 +5,8 @@ linkTitle = "1. Synchronize"
 date = "2026-11-26"
 weight = 10
 description = "The new Synchronize workspace and the Estimate (Dry Run) result."
-tags = ["version 4.0.0"]
-categories = ["version 4.0.0"]
+tags = ["version 3.6.0"]
+categories = ["version 3.6.0"]
 +++
 
 ## The Synchronize workspace

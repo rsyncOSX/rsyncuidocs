@@ -5,8 +5,8 @@ linkTitle = "5. The result"
 date = "2026-11-26"
 weight = 50
 description = "Check the result of a shortcut run in RsyncUI."
-tags = ["version 4.0.0"]
-categories = ["version 4.0.0"]
+tags = ["version 3.6.0"]
+categories = ["version 3.6.0"]
 +++
 
 ## Estimate after the run
