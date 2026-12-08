@@ -27,7 +27,7 @@ or download the latest release from [GitHub](https://github.com/rsyncOSX/RsyncUI
 
 Homebrew verifies the SHA-256 hash automatically. If you download from GitHub, check the hash yourself and compare it with the one on the release page (use the file name you downloaded):
 ```bash
-shasum -a 256 ~/Downloads/RsyncUI.3.5.1.dmg
+shasum -a 256 ~/Downloads/RsyncUI.3.6.0.dmg
 ```
 
 See the [release notes](/blog/releases/) for what is new in each version.

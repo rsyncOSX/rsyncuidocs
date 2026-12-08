@@ -2,9 +2,16 @@
 # A rule only applies when no page exists at the old path.
 # Format: <old path>  <new path>  301
 
-# Docs renamed from version-400 to version-360 (Nov 2026)
-/docs/version-400                /docs/version-360/                    301
-/docs/version-400/*              /docs/version-360/:splat              301
+# Version 3.6.0 test docs merged into the main docs (Dec 2026)
+/docs/version-400                          /blog/releases/                        301
+/docs/version-400/*                        /blog/releases/                        301
+/docs/version-360/synchronize              /docs/core-features/synchronize/       301
+/docs/version-360/task-inspector           /docs/tasks/update-tasks/              301
+/docs/version-360/verify-and-allow         /docs/tasks/verify-task/               301
+/docs/version-360/shortcuts                /docs/advanced/shortcuts/              301
+/docs/version-360/result                   /docs/advanced/shortcuts/              301
+/docs/version-360                          /blog/releases/                        301
+/docs/version-360/*                        /blog/releases/                        301
 
 # Old docs layout
 /docs/synchronize                /docs/core-features/synchronize/      301

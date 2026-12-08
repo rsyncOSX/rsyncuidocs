@@ -19,13 +19,13 @@ New to RsyncUI? Read [Important](/docs/getting-started/important/) first, then [
 
 <div class="alert alert-danger" role="alert">
 
-*Always* verify a new or changed task. After adding or editing a task, or after changing rsync parameters, select *"Verify tasks"* from the primary Sidebar menu.
+*Always* verify a new or changed task. After adding or editing a task, or after changing rsync parameters, verify it in the **Verify** tab of the task inspector.
 
 </div>
 
-Select the task and press the *play* button on the toolbar. This runs rsync with `--dry-run`: rsync reports what it would copy or delete, without changing any files.
+In **Tasks**, select the task, open the **Verify** tab and choose **Verify Task** in the toolbar. This runs rsync with `--dry-run`: rsync reports what it would copy or delete, without changing any files. See [Verify a task](/docs/tasks/verify-task/).
 
-{{< figure src="/images/verifyatask/verifytask.png" alt="Verify tasks view" position="center" style="border-radius: 8px;" >}}
+{{< figure src="/images/ui/verify-result.png" alt="Result of Verify Task" position="center" style="border-radius: 8px;" >}}
 
 ### Stopping a running task
 
@@ -33,9 +33,9 @@ RsyncUI runs the command-line tool `rsync` and monitors its progress until it fi
 
 You can abort a task at any time. Wait until the abort and cleanup have finished before you start another task; otherwise the app may become unresponsive.
 
-### Sidebar options that appear only when needed
+### The sidebar
 
-Two Sidebar menu options appear only when at least one task needs them:
+The sidebar holds the profile picker, *Actions* (Synchronize, Tasks) and *Tools* (Restore, Profiles). Two Sidebar options appear only when at least one task needs them:
 
 - *Snapshot*: for *snapshot* tasks
 	- requires rsync 3.x

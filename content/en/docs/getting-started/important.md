@@ -35,12 +35,12 @@ As a safety precaution, `--delete` is *not* enabled by default on new tasks. Tur
 
 #### Add and remove the delete parameter
 
-Open the task's *Parameters* tab, select the task, and toggle *Add --delete parameter* (**ON** means included). After toggling, remember to update the task.
+In **Tasks**, select the task, open the **Rsync Options** tab in the task inspector, and toggle **Delete destination items missing from the source** under *Destination behavior* (**ON** means included). When it is on, a red warning says that synchronization may remove files from the destination. After toggling, click **Save**.
 
 - if ON, the --delete parameter is included
 - if OFF, the --delete parameter is removed
 
-{{< figure src="/images/rsyncparameters/parameters.png" alt="" position="center" style="border-radius: 8px;" >}}
+{{< figure src="/images/ui/inspector-rsync-options.png" alt="" position="center" style="border-radius: 8px;" >}}
 
 ### Always verify new task
 
@@ -64,7 +64,7 @@ By default, a synchronization overwrites changed files and (with `--delete`) rem
 
 <div class="alert alert-secondary" role="alert">
 
-**Option 1:** `rsync` supports a *backup* flag. Switching it *on* in the task's *Parameters* tab adds the required parameters. You can change the backup directory to any location.  
+**Option 1:** `rsync` supports a *backup* flag. Switching **Backup replaced files** *on* in the task's **Rsync Options** tab adds the required parameters. You can change the backup directory to any location.  
 
 **Option 2:** *Snapshots* keep a full history of earlier versions and require rsync 3.x. See [Snapshots](/docs/core-features/snapshots/).
 

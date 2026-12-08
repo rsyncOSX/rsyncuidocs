@@ -18,7 +18,7 @@ After changing a setting, save the changes to keep them next time you use RsyncU
 **Add Summary log record:**
 
 - default: on
-- a summary of each synchronization is added to the log records; view "Log Listings" from the Sidebar
+- a summary of each synchronization is added to the log records; view them in the **Logs** tab of the task inspector
 
 **Skip time delay for URL-triggered sync**
 

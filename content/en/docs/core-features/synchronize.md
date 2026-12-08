@@ -1,40 +1,40 @@
 +++
 author = "Thomas Evensen"
 title =  "Synchronize data"
-date = "2025-02-10"
+date = "2026-12-08"
 tags = ["synchronize"]
 categories = ["synchronize"]
 +++
 
 <div class="alert alert-secondary" role="alert">
 
-The *Synchronize* view runs all or selected tasks in a single operation via *shortcut actions* or toolbar *functions*.
-
-For a single task, the first double-click initiates a `--dry-run` estimate; a second double-click executes the actual run.
+The *Synchronize* workspace estimates and runs all or selected tasks in a single operation. Estimate first: an estimate is a `--dry-run` that shows what will change, without changing any files.
 
 </div>
 
-Shortcut actions within the *Synchronize* view:
+### The Synchronize workspace
 
-- *estimate* - shortcut `⌘E` estimates all or selected tasks
-- *synchronize* - shortcut `⌘R` synchronizes all or selected tasks without estimation
-  - no progress bar during synchronization; a progress bar requires estimation first
-- *abort* - shortcut `⌘K` stops any running task
+{{< figure src="/images/ui/synchronize.png" alt="Synchronize workspace" position="center" style="border-radius: 8px;" >}}
 
-RsyncUI opens the *Synchronize* view at launch. Click the *wand and stars* (shortcut `⌘E`) on the toolbar to estimate all tasks.
+RsyncUI opens in **Synchronize**. The sidebar holds the profile picker, *Actions* (Synchronize, Tasks) and *Tools* (Restore, Profiles), with the rsync version at the bottom. The task table shows each task with its source, destination (server and path) and when it last ran.
 
-{{< figure src="/images/tasks/tasks.png" alt="" position="center" style="border-radius: 8px;" >}}
+- The run bar at the bottom has **Estimate (Dry Run)** and **Synchronize**. With no task selected, they act on all enabled tasks; select one or more tasks to act on those only.
+- The toolbar has **Estimate & Sync**, which estimates and then synchronizes the tasks with changes, **Reset**, and a filter by Synchronize ID.
+- The synchronization progress is shown below the task table.
 
-The estimate shows blue numbers for tasks with data to synchronize. To synchronize from the summarized estimate view, press the left arrow (shortcut `⌘R`) on the toolbar.
+### Estimate (Dry Run)
 
-Select a row in the estimate view to see details for that task.
+{{< figure src="/images/ui/estimate.png" alt="Estimate result" position="center" style="border-radius: 8px;" >}}
 
-{{< figure src="/images/tasks/estimate.png" alt="" position="center" style="border-radius: 8px;" >}}
+The result of an estimate. Summary cards at the top show files **Created**, **Transferred**, **Deleted** and the **Transfer size** for all tasks. The table shows the numbers per task; tasks with changes are highlighted in blue. Here only *GitHub backup* has changes. Click **Synchronize** to run the estimated tasks.
 
-The detailed rsync output for the selected task. RsyncUI adds parameters that make rsync report more detail.
+### Safer runs
 
-{{< figure src="/images/tasks/estimatedetails.png" alt="" position="center" style="border-radius: 8px;" >}}
+- The run confirmation shows where data goes and which deletion options are in effect.
+- A warning is shown when deletion (`--delete`) is enabled for a task.
+- If a dry run cannot determine the changes, you must confirm before the task runs.
+- After an incomplete preview, only the tasks that were estimated are synchronized.
 
-After the run, the log is updated.
+### After the run
 
-{{< figure src="/images/tasks/logrecords.png" alt="" position="center" style="border-radius: 8px;" >}}
+When the run is done, a log record is added to each task. Open the **Logs** tab in the [task inspector](/docs/tasks/update-tasks/#logs) to see the run history.

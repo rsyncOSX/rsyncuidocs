@@ -10,9 +10,11 @@ A task needs at least a source folder and a destination folder. The destination 
 
 <div class="alert alert-danger" role="alert">
 
-Always verify the result of a new task before executing. Select *"Verify tasks"* from the primary Sidebar menu.
+Always verify the result of a new task before executing. Use the **Verify** tab in the task inspector; see [Verify a task](/docs/tasks/verify-task/).
 
 </div>
+
+In **Tasks**, click **Add Task** in the toolbar. While you create or edit a task, RsyncUI summarises the task direction and its source and destination.
 
 Press `Return` to move to the next field. Pressing `Return` in the last field adds the task. Tasks are saved automatically.
 

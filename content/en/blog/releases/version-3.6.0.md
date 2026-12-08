@@ -16,7 +16,7 @@ If no issues are found during testing, there will be no new builds: the current 
 
 </div>
 
-See [Version 3.6.0](/docs/version-360/) in the documentation for what is new, how to prepare before testing, and a step-by-step walk through the new version.
+In the documentation, see [Synchronize data](/docs/core-features/synchronize/), [Update tasks and the inspector](/docs/tasks/update-tasks/), [Verify a task](/docs/tasks/verify-task/) and [Shortcuts, Siri and Spotlight](/docs/advanced/shortcuts/) for the new interface.
 
 ## What is new
 
@@ -28,4 +28,9 @@ See [Version 3.6.0](/docs/version-360/) in the documentation for what is new, ho
 
 ## Before you test
 
-Back up `~/.rsyncosx` before installing the test release. Homebrew installs the stable version, so download 3.6.0 from the [GitHub release](https://github.com/rsyncOSX/RsyncUI/releases/tag/v3.6.0). See [Before you test](/docs/version-360/#before-you-test) for details, including going back to 3.5.0.
+- **Back up your settings.** RsyncUI keeps its tasks, logs and settings in `~/.rsyncosx`. Copy that folder first:
+  ```bash
+  cp -R ~/.rsyncosx ~/rsyncosx-backup
+  ```
+- **Going back to 3.5.0.** Version 3.5.0 ignores the Shortcuts approvals and drops them if it saves the tasks, so they must be allowed again in 3.6.0. If anything else looks wrong after going back, restore your backup.
+- **Homebrew installs the stable version.** To test 3.6.0, download it from the [GitHub release](https://github.com/rsyncOSX/RsyncUI/releases/tag/v3.6.0).

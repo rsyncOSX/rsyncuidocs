@@ -20,7 +20,7 @@ One widget is embedded in RsyncUI:
 
 - *estimating and synchronizing*
 
-The widget retrieves a saved URL from storage. In the Tasks view, there is a URL view where you can save the required URL. The widget shows whether a validated URL is present. To enable the widget on macOS, click the date and time icon in the upper right corner of your screen. Edit widgets and select RsyncUI, then add the widget.
+The widget retrieves a saved URL from storage. In **Tasks**, select a task and click **URL for RsyncUI Widget** in the **General** tab of the task inspector to save the required URL. The widget shows whether a validated URL is present. To enable the widget on macOS, click the date and time icon in the upper right corner of your screen. Edit widgets and select RsyncUI, then add the widget.
 
 After enabling the widget, a single click on the widget will launch RsyncUI and execute the corresponding action. To modify the URL, update and save the new URL.
 

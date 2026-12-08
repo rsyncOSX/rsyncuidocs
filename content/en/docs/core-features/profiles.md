@@ -22,7 +22,7 @@ Profiles are useful for separating unrelated sets of tasks — for example, one 
 
 ### Creating and switching profiles
 
-Open the profile picker from the toolbar or the File menu. Enter a name and confirm to create a new profile. Selecting an existing profile loads its tasks immediately.
+Select **Profiles** under *Tools* in the sidebar to create and delete profiles. Switch profiles with the profile picker at the top of the sidebar; selecting a profile loads its tasks immediately.
 
 ### Stale task indicator
 

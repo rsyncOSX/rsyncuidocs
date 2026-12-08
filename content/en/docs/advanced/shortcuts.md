@@ -1,23 +1,19 @@
 +++
 author = "Thomas Evensen"
 title = "Shortcuts, Siri and Spotlight"
-linkTitle = "4. Shortcuts"
-date = "2026-11-26"
-weight = 40
-description = "Create and run a Synchronize Tasks shortcut in the Shortcuts app."
-tags = ["version 3.6.0"]
-categories = ["version 3.6.0"]
+date = "2026-12-08"
+tags = ["shortcuts","siri","spotlight","synchronize"]
+categories = ["advanced features"]
 +++
 
 RsyncUI adds two actions to the Shortcuts app. They also work from Siri and Spotlight, without opening the RsyncUI window, and RsyncUI quits by itself when the action is done.
-
 
 | Action | What it does |
 | --- | --- |
 | **Estimate Tasks** | A dry run of a profile, or of selected tasks. Reports files to transfer, size and files to delete. Changes nothing, and works for every task. |
 | **Synchronize Tasks** | Estimates first, then synchronizes the tasks that have changes, following each task's own `--delete` setting. Writes log records like a run in RsyncUI. |
 
-*Synchronize Tasks* only runs tasks that are allowed in Shortcuts (see *Verify and allow a task*). Before synchronizing, it also stops when:
+*Synchronize Tasks* only runs tasks that are verified and allowed in Shortcuts; see [Verify a task](/docs/tasks/verify-task/#allow-the-task-in-shortcuts). Before synchronizing, it also stops when:
 
 - the source folder of a task with `--delete` is missing or empty, for example a disconnected drive
 - **Confirm execute** is turned on in Settings and the estimate needs confirmation
@@ -28,41 +24,53 @@ The actions, messages and Siri phrases are available in English, Simplified Chin
 
 ## Shortcuts on the Dock
 
-Shortcuts can be incorporated into the Dock for convenient access. The Default profile features both RsyncUI shortcuts included here.
+Shortcuts can be added to the Dock for quick access. Here, both RsyncUI shortcuts for the Default profile are on the Dock.
 
-{{< figure src="/images/version400/dock.png" alt="RsyncUI Shortcuts on the Dock" position="center" style="border-radius: 8px;" >}}
+{{< figure src="/images/ui/shortcuts-dock.png" alt="RsyncUI Shortcuts on the Dock" position="center" style="border-radius: 8px;" >}}
 
 ## RsyncUI actions in Shortcuts
 
-{{< figure src="/images/version400/nr9.png" alt="RsyncUI actions in the Shortcuts app" position="center" style="border-radius: 8px;" >}}
+{{< figure src="/images/ui/shortcuts-actions.png" alt="RsyncUI actions in the Shortcuts app" position="center" style="border-radius: 8px;" >}}
 
 In the Shortcuts app, search for *rsyncui* to find the two RsyncUI actions: **Estimate Tasks** and **Synchronize Tasks**.
 
 ## Create a Synchronize Tasks shortcut
 
-{{< figure src="/images/version400/nr10.png" alt="Synchronize Tasks action" position="center" style="border-radius: 8px;" >}}
+{{< figure src="/images/ui/shortcuts-synchronize-action.png" alt="Synchronize Tasks action" position="center" style="border-radius: 8px;" >}}
 
 Adding **Synchronize Tasks** creates the action *Synchronize Tasks in Default*. Choose the profile, and optionally the tasks (leave empty for all tasks in the profile). The expand arrow shows more options, such as **Maximum Deletions**.
 
 ## The shortcut in the library
 
-{{< figure src="/images/version400/nr11.png" alt="Shortcut in the Shortcuts library" position="center" style="border-radius: 8px;" >}}
+{{< figure src="/images/ui/shortcuts-library.png" alt="Shortcut in the Shortcuts library" position="center" style="border-radius: 8px;" >}}
 
 The new shortcut appears under *All Shortcuts* and can be run from the Shortcuts app, Siri or Spotlight.
 
 ## Tasks not allowed
 
-{{< figure src="/images/version400/nr12.png" alt="Not allowed in Shortcuts message" position="center" style="border-radius: 8px;" >}}
+{{< figure src="/images/ui/shortcuts-not-allowed.png" alt="Not allowed in Shortcuts message" position="center" style="border-radius: 8px;" >}}
 
 Running the shortcut while only *GitHub backup* is allowed stops with a message listing the tasks that are not allowed (*GitDocuments* and *DXO Database V9*), asking you to verify them in RsyncUI and allow them in Shortcuts.
 
 ## All tasks allowed
 
-{{< figure src="/images/version400/nr13.png" alt="All tasks allowed" position="center" style="border-radius: 8px;" >}}
+{{< figure src="/images/ui/shortcuts-all-allowed.png" alt="All tasks allowed" position="center" style="border-radius: 8px;" >}}
 
 After verifying and allowing the remaining tasks, every task in the list has a green checkmark. With no task selected, the inspector says *Select a task*.
 
-## Unknown Action" in Shortcuts?
+## After the shortcut run
+
+{{< figure src="/images/ui/shortcuts-estimate-after.png" alt="Estimate after the shortcut run" position="center" style="border-radius: 8px;" >}}
+
+The shortcut now runs without the message. RsyncUI estimates the tasks, synchronizes the ones with changes and quits by itself when done. A new estimate in RsyncUI afterwards shows zero changes for all tasks: the shortcut has synchronized *GitHub backup*.
+
+### The log record
+
+{{< figure src="/images/ui/shortcuts-log-record.png" alt="Log record written by the shortcut" position="center" style="border-radius: 8px;" >}}
+
+The **Logs** tab in the task inspector for *GitHub backup* has a new record at the top (*410 files : 11.3 MB*), written by the shortcut run just like a run inside RsyncUI.
+
+## "Unknown Action" in Shortcuts?
 
 <div class="alert alert-info" role="alert">
 

@@ -93,4 +93,4 @@ A successful login confirms the key pair is working. If it fails, check that `ss
 
 #### Step 5: Configure RsyncUI
 
-Open **Settings → SSH** and enter your custom keypath and identity file. RsyncUI will apply these settings to all remote tasks. You can also set per-task SSH parameters in the task's Parameters tab, which will override the global setting.
+Open **Settings → SSH** and enter your custom keypath and identity file. RsyncUI will apply these settings to all remote tasks. You can also set per-task SSH parameters under *SSH connection* in the task's **Rsync Options** tab, which will override the global setting.
