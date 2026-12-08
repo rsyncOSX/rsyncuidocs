@@ -7,9 +7,11 @@
 /docs/version-400/*                        /blog/releases/                        301
 /docs/version-360/synchronize              /docs/core-features/synchronize/       301
 /docs/version-360/task-inspector           /docs/tasks/update-tasks/              301
-/docs/version-360/verify-and-allow         /docs/tasks/verify-task/               301
-/docs/version-360/shortcuts                /docs/advanced/shortcuts/              301
-/docs/version-360/result                   /docs/advanced/shortcuts/              301
+/docs/version-360/verify-and-allow         /docs/shortcuts/verify-and-allow/      301
+/docs/version-360/shortcuts                /docs/shortcuts/create-shortcut/       301
+/docs/version-360/result                   /docs/shortcuts/after-the-run/         301
+/docs/tasks/verify-task                    /docs/shortcuts/verify-and-allow/      301
+/docs/advanced/shortcuts                   /docs/shortcuts/                       301
 /docs/version-360                          /blog/releases/                        301
 /docs/version-360/*                        /blog/releases/                        301
 

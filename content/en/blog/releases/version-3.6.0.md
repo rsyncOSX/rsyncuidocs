@@ -14,7 +14,7 @@ categories = ["changelog"]
 
 </div>
 
-In the documentation, see [Synchronize data](/docs/core-features/synchronize/), [Update tasks and the inspector](/docs/tasks/update-tasks/), [Verify a task](/docs/tasks/verify-task/) and [Shortcuts, Siri and Spotlight](/docs/advanced/shortcuts/) for the new interface.
+In the documentation, see [Synchronize data](/docs/core-features/synchronize/), [Update tasks and the inspector](/docs/tasks/update-tasks/), [Verify a task](/docs/shortcuts/verify-and-allow/) and [Shortcuts, Siri and Spotlight](/docs/shortcuts/) for the new interface.
 
 ## What is new
 

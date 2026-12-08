@@ -10,7 +10,7 @@ A task needs at least a source folder and a destination folder. The destination 
 
 <div class="alert alert-danger" role="alert">
 
-Always verify the result of a new task before executing. Use the **Verify** tab in the task inspector; see [Verify a task](/docs/tasks/verify-task/).
+Always verify the result of a new task before executing. Use the **Verify** tab in the task inspector; see [Verify a task](/docs/shortcuts/verify-and-allow/).
 
 </div>
 

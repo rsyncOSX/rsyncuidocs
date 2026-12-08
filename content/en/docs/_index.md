@@ -6,6 +6,12 @@ menu: { main: { weight: 20 } }
 
 *RsyncUI* is a macOS app for synchronizing files, built with Swift and SwiftUI for macOS Sonoma and later. RsyncUI provides the interface; the command-line tool rsync does the actual synchronization.
 
+<div class="alert alert-info" role="alert">
+
+**New in version 3.6.0: Shortcuts, Siri and Spotlight.** Estimate and synchronize your tasks from the Shortcuts app, Siri or Spotlight, without opening the RsyncUI window. Tasks must be verified and allowed in RsyncUI first. See [Shortcuts, Siri and Spotlight](/docs/shortcuts/).
+
+</div>
+
 RsyncUI is free and open source under the [MIT license](/docs/reference/license/), and will stay that way.
 
 ### Start here

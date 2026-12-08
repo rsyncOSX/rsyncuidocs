@@ -23,7 +23,7 @@ New to RsyncUI? Read [Important](/docs/getting-started/important/) first, then [
 
 </div>
 
-In **Tasks**, select the task, open the **Verify** tab and choose **Verify Task** in the toolbar. This runs rsync with `--dry-run`: rsync reports what it would copy or delete, without changing any files. See [Verify a task](/docs/tasks/verify-task/).
+In **Tasks**, select the task, open the **Verify** tab and choose **Verify Task** in the toolbar. This runs rsync with `--dry-run`: rsync reports what it would copy or delete, without changing any files. See [Verify a task](/docs/shortcuts/verify-and-allow/).
 
 {{< figure src="/images/ui/verify-result.png" alt="Result of Verify Task" position="center" style="border-radius: 8px;" >}}
 

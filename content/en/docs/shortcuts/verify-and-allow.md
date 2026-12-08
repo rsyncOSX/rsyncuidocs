@@ -1,16 +1,19 @@
 +++
 author = "Thomas Evensen"
-title = "Verify a task"
+title = "Verify and allow a task"
+linkTitle = "1. Verify and allow"
 date = "2026-12-08"
-tags = ["verify","shortcuts"]
-categories = ["synchronize"]
+weight = 10
+description = "Verify a task and allow it to be synchronized from Shortcuts."
+tags = ["verify","shortcuts","version 3.6.0"]
+categories = ["shortcuts"]
 +++
 
 Always verify a new or changed task before you run it. Verifying runs rsync with `--dry-run`: rsync reports what it would copy or delete, without changing any files.
 
 1. In **Tasks**, select the task and open the **Verify** tab in the task inspector.
 2. Choose **Verify Task** in the toolbar and check the result.
-3. Optional: to let the *Synchronize Tasks* shortcut run the task, click **Not allowed in Shortcuts** in the toolbar. It turns into a green **Allowed in Shortcuts**, and the task gets a green checkmark in the task list.
+3. To let the *Synchronize Tasks* shortcut run the task, click **Not allowed in Shortcuts** in the toolbar. It turns into a green **Allowed in Shortcuts**, and the task gets a green checkmark in the task list.
 
 ### The Verify tab
 
@@ -26,6 +29,8 @@ The **Verify** tab shows the exact rsync command for the selected action, and ot
 
 ### Allow the task in Shortcuts
 
-*Synchronize Tasks* in [Shortcuts, Siri and Spotlight](/docs/advanced/shortcuts/) only runs tasks you have approved. After checking the result of **Verify Task**, click **Not allowed in Shortcuts** to allow the task. The toolbar now shows a green **Allowed in Shortcuts**, the task gets a checkmark in the task list, and clicking the toggle again removes the approval.
+*Synchronize Tasks* in [Shortcuts, Siri and Spotlight](/docs/shortcuts/) only runs tasks you have approved. After checking the result of **Verify Task**, click **Not allowed in Shortcuts** to allow the task. The toolbar now shows a green **Allowed in Shortcuts**, the task gets a checkmark in the task list, and clicking the toggle again removes the approval.
 
 Changing what the task does (source, destination, server, user, rsync or SSH options) removes the approval, so the task must be verified again. Renaming the task does not.
+
+Next: [Create a shortcut](/docs/shortcuts/create-shortcut/).

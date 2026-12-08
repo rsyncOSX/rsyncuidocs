@@ -12,7 +12,7 @@ You can adjust the defaults. Task configurations store their parameters, includi
 
 <div class="alert alert-danger" role="alert">
 
-Always verify the result after changing rsync parameters. Use the **Verify** tab in the task inspector; see [Verify a task](/docs/tasks/verify-task/).
+Always verify the result after changing rsync parameters. Use the **Verify** tab in the task inspector; see [Verify a task](/docs/shortcuts/verify-and-allow/).
 
 </div>
 

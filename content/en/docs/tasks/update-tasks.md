@@ -11,7 +11,7 @@ In **Tasks**, selecting a task opens the task inspector on the right. The inspec
 
 <div class="alert alert-danger" role="alert">
 
-After changing any task parameter, always verify the task with a `--dry-run` before executing it. Use the **Verify** tab in the task inspector; see [Verify a task](/docs/tasks/verify-task/).
+After changing any task parameter, always verify the task with a `--dry-run` before executing it. Use the **Verify** tab in the task inspector; see [Verify a task](/docs/shortcuts/verify-and-allow/).
 
 </div>
 
@@ -35,7 +35,7 @@ The **Logs** tab shows the run history of the selected task: date, number of fil
 
 ### Verify
 
-The **Verify** tab shows the exact rsync command for the task and runs a dry run of it. It is also where a task is allowed in Shortcuts. See [Verify a task](/docs/tasks/verify-task/).
+The **Verify** tab shows the exact rsync command for the task and runs a dry run of it. It is also where a task is allowed in Shortcuts. See [Verify a task](/docs/shortcuts/verify-and-allow/).
 
 ### Halting and releasing tasks
 
