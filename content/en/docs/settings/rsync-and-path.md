@@ -19,7 +19,7 @@ It is recommended to install the latest version of `rsync`. RsyncUI provides dir
 
 #### Path rsync
 
-The *snapshot* and *syncremote* features require the latest rsync. If an updated or new rsync is not installed by Homebrew, set the path manually.
+The *Snapshot* and *Remote pull* task types require the latest rsync. If an updated or new rsync is not installed by Homebrew, set the path manually.
 
 - If `Rsync v3.x` is enabled, set the *optional path* if not installed by Homebrew.
 - Any version of `rsync` will work, but only the default macOS versions and the latest rsync release have been tested

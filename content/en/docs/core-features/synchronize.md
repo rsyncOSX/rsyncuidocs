@@ -20,7 +20,9 @@ RsyncUI opens in **Synchronize**. The sidebar holds the profile picker, *Actions
 
 - The run bar at the bottom has **Estimate (Dry Run)** and **Synchronize**. With no task selected, they act on all enabled tasks; select one or more tasks to act on those only.
 - The toolbar has **Estimate & Sync**, which estimates and then synchronizes the tasks with changes, **Reset**, and a filter by Synchronize ID.
+- Select a task to see a summary below the table: its source and destination, with the remote user and server.
 - The synchronization progress is shown below the task table.
+- Right-click a task to halt it (**Toggle halt task**); see [Pause a task](/docs/getting-started/important/#pause-a-task).
 
 ### Estimate (Dry Run)
 

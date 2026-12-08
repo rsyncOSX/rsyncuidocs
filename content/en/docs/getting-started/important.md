@@ -54,9 +54,9 @@ Incorrect rsync parameters can delete data, and RsyncUI does not block such choi
 
 ### Pause a task
 
-You can pause (halt) a task so it is skipped. In the Synchronize view, right-click a task to toggle halt; the task keeps its type when resumed. Halted tasks are greyed out.
+You can pause (halt) a task so it is skipped. In **Synchronize**, right-click a task and choose **Toggle halt task**; choose it again to resume the task. The task keeps its type when resumed. Halted tasks are greyed out.
 
-{{< figure src="/images/important/halttask.png" alt="" position="center" style="border-radius: 8px;" >}}
+{{< figure src="/images/ui/halt-task.webp" alt="Toggle halt task in the context menu" position="center" style="border-radius: 8px;" >}}
 
 ### Keep copies of changed or deleted files
 

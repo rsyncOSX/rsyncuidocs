@@ -26,4 +26,4 @@ Select **Profiles** under *Tools* in the sidebar to create and delete profiles. 
 
 ### Stale task indicator
 
-The list on the right shows tasks not updated within the number of days set under "Mark days after" in Settings. Tasks older than that threshold are highlighted in red as a reminder to run them.
+In **Synchronize**, tasks that have not run within the number of days set under "Mark days after" in Settings get an orange dot, and their *Last run* is shown in orange, as a reminder to run them.

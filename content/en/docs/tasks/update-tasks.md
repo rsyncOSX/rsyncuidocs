@@ -39,4 +39,4 @@ The **Verify** tab shows the exact rsync command for the task and runs a dry run
 
 ### Halting and releasing tasks
 
-Right-click a task and select **Halt** to temporarily disable it. A halted task is excluded from estimates and execution. Right-click again and select **Release** to restore it; the task resumes with its original type.
+In **Synchronize**, right-click a task and choose **Toggle halt task** to temporarily disable it. A halted task is excluded from estimates and execution. Choose **Toggle halt task** again to restore it; the task resumes with its original type. See [Pause a task](/docs/getting-started/important/#pause-a-task).

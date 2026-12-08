@@ -40,4 +40,4 @@ After installation, configure RsyncUI:
 2. Enable *Rsync ver3.x*
 3. RsyncUI sets the correct path automatically: `/opt/homebrew/bin` on Apple Silicon, `/usr/local/bin` on Intel Macs
 
-**Note:** *snapshot* and *syncremote* tasks require rsync 3.x; the built-in version does not support them.
+**Note:** *Snapshot* and *Remote pull* tasks require rsync 3.x; the built-in version does not support them.
