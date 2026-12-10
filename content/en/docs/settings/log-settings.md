@@ -38,7 +38,7 @@ After changing a setting, save the changes to keep them next time you use RsyncU
 **Continue if a volume is not mounted**
 
 - default: off
-- new in version 3.6.1
+- **new in version 3.6.1 test build**
 - if off, estimate and synchronize stop at the first task that fails, as before
 - if on, a task that uses a local disk under `/Volumes` that is not mounted is skipped, and estimate and synchronize continue with the other tasks
 - the task is only skipped when `rsync` fails and the volume is missing; any other error still stops the run

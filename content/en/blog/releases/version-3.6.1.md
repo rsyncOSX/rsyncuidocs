@@ -10,7 +10,7 @@ categories = ["changelog"]
 
 <div class="alert alert-warning" role="alert">
 
-**Version 3.6.1 is in development.** There is no build yet. This page lists the changes so far and will be updated until the release.
+**Version 3.6.1 is in development.** This page lists the changes so far and will be updated until the release.
 
 </div>
 
