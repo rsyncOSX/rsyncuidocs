@@ -35,6 +35,18 @@ After changing a setting, save the changes to keep them next time you use RsyncU
 - default: off
 - automatic profile selection when RsyncUI detects a new mount of a local attached disk
 
+**Continue if a volume is not mounted**
+
+- default: off
+- new in version 3.6.1
+- if off, estimate and synchronize stop at the first task that fails, as before
+- if on, a task that uses a local disk under `/Volumes` that is not mounted is skipped, and estimate and synchronize continue with the other tasks
+- the task is only skipped when `rsync` fails and the volume is missing; any other error still stops the run
+- only local paths are checked: the source, and the destination of local tasks
+- skipped tasks are not synchronized, get no log record, and keep their last run date
+- when the run is done, one message lists the tasks that were not synchronized and the volume each one needs
+- the *Estimate Tasks* and *Synchronize Tasks* Shortcuts actions are not affected
+
 **Always show estimate summary**
 
 - default "on"
